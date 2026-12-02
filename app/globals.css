@@ -192,6 +192,21 @@ nav a:hover,.post-copy h3 a:hover { color:var(--accent); }
 .prose img[src="/images/todo-list-structure.svg"] {
   width: min(100%, 480px);
 }
+.prose img[src^="/images/tech-stack-selection-02-"] {
+  max-width: min(100%, 480px);
+}
+.prose ul:has(> li > img[src="/images/tech-stack-selection-02-02.png"]):has(> li > img[src="/images/tech-stack-selection-02-03.png"]) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 20px;
+  list-style: none;
+  padding-left: 0;
+}
+.prose img:is([src="/images/tech-stack-selection-02-02.png"], [src="/images/tech-stack-selection-02-03.png"]) {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+}
 .article-end { display:flex; justify-content:space-between; gap:20px; border-top:1px solid var(--line); margin-top:60px; padding-top:24px; color:var(--muted); font-size:13px; }
 .empty { text-align:center; padding:70px 0; }.empty h1,.empty h3 { font-weight:700; margin:18px 0; }.empty p { color:var(--muted); margin:18px 0; }
 .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
