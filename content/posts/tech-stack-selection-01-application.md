@@ -2,7 +2,7 @@
 title: '서비스를 만들기 위한 기술 스택 선정 (1)'
 description: 'Frontend, Backend, Database'
 date: '2026-11-25'
-tags: ['E2E', 'FullStack']
+tags: ['E2E', 'FullStack', '애플리케이션']
 draft: false
 ---
 

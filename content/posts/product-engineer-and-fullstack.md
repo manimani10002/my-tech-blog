@@ -2,7 +2,7 @@
 title: 'Product Engineer, 결국 풀스택 개발자가 되어야 할까?'
 description: '대AI 시대, 나는 어디까지 개발할 수 있어야 하는가'
 date: '2026-11-23'
-tags: ['E2E', '개발철학']
+tags: ['개발철학', 'E2E', 'FullStack']
 draft: false
 ---
 

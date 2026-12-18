@@ -2,7 +2,7 @@
 title: '서비스를 만들기 위한 기술 스택 선정 (2)'
 description: 'Server, Container, Web Server'
 date: '2026-12-02'
-tags: ['E2E', 'FullStack']
+tags: ['E2E', 'FullStack', '인프라']
 draft: false
 ---
 
