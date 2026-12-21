@@ -1,7 +1,7 @@
 ---
 title: '서비스를 만들기 위한 기술 스택 선정 (3)'
 description: 'CI/CD'
-date: '2026-12-03'
+date: '2026-12-16'
 tags: ['E2E', 'FullStack', 'DevOps']
 draft: false
 ---
